@@ -1,0 +1,33 @@
+<section class="dashboard">
+
+    <div class="page-header">
+
+        <div>
+
+            <h2>Dashboard</h2>
+
+            <p>Loan Application Overview</p>
+
+        </div>
+
+    </div>
+
+    <app-summary-cards
+        [cards]="summaryCards()">
+    </app-summary-cards>
+
+    <app-filter-bar
+
+        (applyFilter)="onApplyFilter()"
+
+        (openCalendar)="onCalendar()"
+
+        (download)="onDownload()">
+
+    </app-filter-bar>
+
+    <app-lead-table
+        [data]="leads()">
+    </app-lead-table>
+
+</section>

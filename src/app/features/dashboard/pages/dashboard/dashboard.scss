@@ -1,0 +1,44 @@
+h2{
+    margin:0;
+}
+.dashboard{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:24px;
+
+}
+
+.page-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.page-header h2{
+
+    margin:0;
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:#24324a;
+
+}
+
+.page-header p{
+
+    margin-top:6px;
+
+    color:#7a8699;
+
+    font-size:14px;
+
+}

@@ -1,0 +1,291 @@
+{
+  "summary": [
+    {
+      "id": 1,
+      "icon": "workspace_premium",
+      "watermark": "task_alt",
+      "background": "#57A37C",
+      "activeIndex": 1,
+      "items": [
+        {
+          "label": "Pending for Submission",
+          "count": 2910
+        },
+        {
+          "label": "Lead Submitted",
+          "count": 2500
+        },
+        {
+          "label": "Dedupe Pass",
+          "count": 1973
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "icon": "description",
+      "watermark": "description",
+      "background": "#5A57D6",
+      "activeIndex": 0,
+      "items": [
+        {
+          "label": "Decision Trigger Initiate",
+          "count": 1973
+        },
+        {
+          "label": "Decision Approved",
+          "count": 1872
+        },
+        {
+          "label": "Offer Accepted",
+          "count": 1823
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "icon": "verified_user",
+      "watermark": "verified",
+      "background": "#3F4A5D",
+      "activeIndex": 0,
+      "items": [
+        {
+          "label": "KYC Approved",
+          "count": 1521
+        },
+        {
+          "label": "Mandate Registered",
+          "count": 1423
+        },
+        {
+          "label": "Agreement Signed",
+          "count": 1602
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "icon": "currency_rupee",
+      "watermark": "account_balance_wallet",
+      "background": "#D66589",
+      "activeIndex": 0,
+      "items": [
+        {
+          "label": "Agreement Signed",
+          "count": 1209
+        },
+        {
+          "label": "Disbursement Initiated",
+          "count": 1192
+        },
+        {
+          "label": "Disbursement",
+          "count": 1023
+        }
+      ]
+    }
+  ],
+
+  "leads": [
+    {
+      "id": 1,
+      "leadName": "Rahul Sharma",
+      "leadId": "DMI100001",
+      "loanType": "Personal Loan",
+      "loanAmount": 500000,
+      "createdDate": "2025-07-01",
+      "status": "Pending",
+      "creditScore": 745
+    },
+    {
+      "id": 2,
+      "leadName": "Amit Verma",
+      "leadId": "DMI100002",
+      "loanType": "Home Loan",
+      "loanAmount": 3500000,
+      "createdDate": "2025-07-02",
+      "status": "Approved",
+      "creditScore": 802
+    },
+    {
+      "id": 3,
+      "leadName": "Sneha Gupta",
+      "leadId": "DMI100003",
+      "loanType": "Business Loan",
+      "loanAmount": 1200000,
+      "createdDate": "2025-07-03",
+      "status": "Rejected",
+      "creditScore": 612
+    },
+    {
+      "id": 4,
+      "leadName": "Priya Singh",
+      "leadId": "DMI100004",
+      "loanType": "Gold Loan",
+      "loanAmount": 300000,
+      "createdDate": "2025-07-03",
+      "status": "Disbursed",
+      "creditScore": 781
+    },
+    {
+      "id": 5,
+      "leadName": "Rohit Kumar",
+      "leadId": "DMI100005",
+      "loanType": "Vehicle Loan",
+      "loanAmount": 900000,
+      "createdDate": "2025-07-04",
+      "status": "Pending",
+      "creditScore": 698
+    },
+    {
+      "id": 6,
+      "leadName": "Neha Agarwal",
+      "leadId": "DMI100006",
+      "loanType": "Personal Loan",
+      "loanAmount": 650000,
+      "createdDate": "2025-07-04",
+      "status": "Approved",
+      "creditScore": 788
+    },
+    {
+      "id": 7,
+      "leadName": "Vikas Yadav",
+      "leadId": "DMI100007",
+      "loanType": "Business Loan",
+      "loanAmount": 2200000,
+      "createdDate": "2025-07-05",
+      "status": "Pending",
+      "creditScore": 720
+    },
+    {
+      "id": 8,
+      "leadName": "Anjali Mehta",
+      "leadId": "DMI100008",
+      "loanType": "Home Loan",
+      "loanAmount": 4800000,
+      "createdDate": "2025-07-05",
+      "status": "Approved",
+      "creditScore": 835
+    },
+    {
+      "id": 9,
+      "leadName": "Deepak Jain",
+      "leadId": "DMI100009",
+      "loanType": "Gold Loan",
+      "loanAmount": 450000,
+      "createdDate": "2025-07-06",
+      "status": "Rejected",
+      "creditScore": 640
+    },
+    {
+      "id": 10,
+      "leadName": "Karan Malhotra",
+      "leadId": "DMI100010",
+      "loanType": "Vehicle Loan",
+      "loanAmount": 1100000,
+      "createdDate": "2025-07-06",
+      "status": "Disbursed",
+      "creditScore": 774
+    },
+{
+  "id": 11,
+  "leadName": "Pooja Mishra",
+  "leadId": "DMI100011",
+  "loanType": "Personal Loan",
+  "loanAmount": 750000,
+  "createdDate": "2025-07-07",
+  "status": "Pending",
+  "creditScore": 710
+},
+{
+  "id": 12,
+  "leadName": "Arjun Kapoor",
+  "leadId": "DMI100012",
+  "loanType": "Business Loan",
+  "loanAmount": 1800000,
+  "createdDate": "2025-07-07",
+  "status": "Approved",
+  "creditScore": 820
+},
+{
+  "id": 13,
+  "leadName": "Meera Nair",
+  "leadId": "DMI100013",
+  "loanType": "Home Loan",
+  "loanAmount": 4200000,
+  "createdDate": "2025-07-08",
+  "status": "Disbursed",
+  "creditScore": 795
+},
+{
+  "id": 14,
+  "leadName": "Sanjay Patel",
+  "leadId": "DMI100014",
+  "loanType": "Gold Loan",
+  "loanAmount": 280000,
+  "createdDate": "2025-07-08",
+  "status": "Rejected",
+  "creditScore": 625
+},
+{
+  "id": 15,
+  "leadName": "Nisha Arora",
+  "leadId": "DMI100015",
+  "loanType": "Vehicle Loan",
+  "loanAmount": 950000,
+  "createdDate": "2025-07-09",
+  "status": "Pending",
+  "creditScore": 730
+},
+{
+  "id": 16,
+  "leadName": "Mohit Saxena",
+  "leadId": "DMI100016",
+  "loanType": "Personal Loan",
+  "loanAmount": 540000,
+  "createdDate": "2025-07-09",
+  "status": "Approved",
+  "creditScore": 780
+},
+{
+  "id": 17,
+  "leadName": "Kavita Joshi",
+  "leadId": "DMI100017",
+  "loanType": "Business Loan",
+  "loanAmount": 2600000,
+  "createdDate": "2025-07-10",
+  "status": "Pending",
+  "creditScore": 742
+},
+{
+  "id": 18,
+  "leadName": "Rakesh Tiwari",
+  "leadId": "DMI100018",
+  "loanType": "Home Loan",
+  "loanAmount": 5100000,
+  "createdDate": "2025-07-10",
+  "status": "Approved",
+  "creditScore": 845
+},
+{
+  "id": 19,
+  "leadName": "Simran Kaur",
+  "leadId": "DMI100019",
+  "loanType": "Gold Loan",
+  "loanAmount": 350000,
+  "createdDate": "2025-07-11",
+  "status": "Disbursed",
+  "creditScore": 765
+},
+{
+  "id": 20,
+  "leadName": "Aditya Rao",
+  "leadId": "DMI100020",
+  "loanType": "Vehicle Loan",
+  "loanAmount": 1250000,
+  "createdDate": "2025-07-11",
+  "status": "Rejected",
+  "creditScore": 655
+}
+  ]
+}

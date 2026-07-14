@@ -1,0 +1,151 @@
+.header {
+
+    height: 72px;
+
+    background: #ffffff;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 24px;
+
+    border-bottom: 1px solid #e8e8e8;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+}
+
+.logo-section {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+.logo-box {
+
+    width: 44px;
+
+    height: 44px;
+
+    border-radius: 8px;
+
+    background: #0d6efd;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-weight: 700;
+
+}
+
+.logo-text h3 {
+
+    margin: 0;
+
+    font-size: 18px;
+
+    color: #1d3557;
+
+}
+
+.search-section {
+
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+.search-section mat-form-field {
+
+    width: 420px;
+
+}
+
+.profile-section {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+}
+
+.user-info {
+
+    text-align: right;
+
+}
+
+.welcome {
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+.company {
+
+    font-size: 12px;
+
+    color: gray;
+
+}
+
+.menu-btn {
+
+    width: 42px;
+
+    height: 42px;
+
+    border-radius: 50%;
+
+    border: 2px solid #1976d2;
+
+    background: white;
+
+    cursor: pointer;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+.menu-btn mat-icon {
+
+    color: #1976d2;
+
+}
+
+@media (max-width:900px){
+
+    .search-section{
+
+        display:none;
+
+    }
+
+}

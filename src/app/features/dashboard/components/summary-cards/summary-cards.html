@@ -1,0 +1,63 @@
+<div class="cards">
+
+    @for(card of cards; track $index){
+
+    <div class="card"
+         [style.background]="card.background">
+
+        <div class="watermark">
+
+            <mat-icon>
+
+                {{card.watermark}}
+
+            </mat-icon>
+
+        </div>
+
+        <div class="top-icon">
+
+            <mat-icon>
+
+                {{card.icon}}
+
+            </mat-icon>
+
+        </div>
+
+        <div class="items">
+
+            @for(item of card.items; track $index){
+
+            <div class="item"
+                 [class.active]="$index===card.activeIndex">
+
+                <div class="left">
+
+                    <span class="circle"></span>
+
+                    <span>
+
+                        {{item.label}}
+
+                    </span>
+
+                </div>
+
+                <strong>
+
+                    {{item.count}}
+
+                </strong>
+
+            </div>
+
+            }
+
+        </div>
+
+    </div>
+
+    }
+
+</div>

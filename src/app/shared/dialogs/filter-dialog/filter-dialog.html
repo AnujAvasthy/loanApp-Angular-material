@@ -1,0 +1,112 @@
+<h2 mat-dialog-title>
+    Apply Filters
+</h2>
+
+<mat-dialog-content>
+
+    <mat-form-field appearance="outline">
+
+        <mat-label>Status</mat-label>
+
+        <mat-select [(ngModel)]="status">
+
+            @for (item of statuses; track item) {
+
+                <mat-option [value]="item">
+                    {{ item }}
+                </mat-option>
+
+            }
+
+        </mat-select>
+
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+
+        <mat-label>Loan Type</mat-label>
+
+        <mat-select [(ngModel)]="loanType">
+
+            @for (item of loanTypes; track item) {
+
+                <mat-option [value]="item">
+                    {{ item }}
+                </mat-option>
+
+            }
+
+        </mat-select>
+
+    </mat-form-field>
+
+    <div class="date-row">
+
+        <mat-form-field appearance="outline">
+
+            <mat-label>From Date</mat-label>
+
+            <input
+                matInput
+                [matDatepicker]="fromPicker"
+                [(ngModel)]="fromDate">
+
+            <mat-datepicker-toggle
+                matSuffix
+                [for]="fromPicker">
+            </mat-datepicker-toggle>
+
+            <mat-datepicker #fromPicker></mat-datepicker>
+
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+
+            <mat-label>To Date</mat-label>
+
+            <input
+                matInput
+                [matDatepicker]="toPicker"
+                [(ngModel)]="toDate">
+
+            <mat-datepicker-toggle
+                matSuffix
+                [for]="toPicker">
+            </mat-datepicker-toggle>
+
+            <mat-datepicker #toPicker></mat-datepicker>
+
+        </mat-form-field>
+
+    </div>
+
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+
+    <button
+        mat-button
+        (click)="cancel()">
+
+        Cancel
+
+    </button>
+
+    <button
+        mat-button
+        (click)="reset()">
+
+        Reset
+
+    </button>
+
+    <button
+        mat-flat-button
+        color="primary"
+        (click)="apply()">
+
+        Apply
+
+    </button>
+
+</mat-dialog-actions>
